@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Organic Apples",
+    "price": 3.50,
+    "image": "assets/images/apple.png",
+    "description": "Freshly picked organic apples from Cameron Highlands.",
+    "category": "Fruits"
+  },
+  {
+    "id": 2,
+    "name": "Whole Wheat Bread",
+    "price": 4.20,
+    "image": "assets/images/bread.png",
+    "description": "Healthy and fresh-baked whole wheat bread.",
+    "category": "Perishables"
+  },
+  {
+    "id": 3,
+    "name": "Bananas",
+    "price": 2.80,
+    "image": "assets/images/banana.png",
+    "description": "Sweet and ripe local bananas.",
+    "category": "Fruits"
+  },
+  {
+    "id": 4,
+    "name": "Frozen Chicken Nuggets",
+    "price": 9.90,
+    "image": "assets/images/nuggets.png",
+    "description": "Ready-to-cook crispy frozen chicken nuggets.",
+    "category": "Frozen"
+  },
+  {
+    "id": 5,
+    "name": "Potato Chips",
+    "price": 3.80,
+    "image": "assets/images/chips.png",
+    "description": "Crispy salted potato chips.",
+    "category": "Snacks"
+  },
+  {
+    "id": 6,
+    "name": "Orange Juice",
+    "price": 5.50,
+    "image": "assets/images/oj.png",
+    "description": "100% pure squeezed orange juice.",
+    "category": "Beverages"
+  },
+  {
+    "id": 7,
+    "name": "Carrots",
+    "price": 2.00,
+    "image": "assets/images/carrots.png",
+    "description": "Crunchy and fresh local carrots.",
+    "category": "Vegetables"
+  }
+]
